@@ -14,7 +14,7 @@
 ---
 
 ## Projects
-- AI-Based Hand Gesture Recognition System with Speech Integration  
+- [AI-Based Hand Gesture Recognition System with Speech Integration](https://github.com/CodeQuirkTitan49/AI-Based-Hand-Gesture-Recognition-System-with-Speech-to-Text-Integration)
 - Resume Builder using Java  
 - Playlist Manager using Data Structures in C
 
