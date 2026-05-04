@@ -1,7 +1,7 @@
 # Hello, I'm Samyuktha Jannu
 
  Engineering Student  
- C, Java, and Python | Applied through projects and problem solving 
+ C, Java, and Python | Applied through projects and problem solving                                                   
  Interested in AI, problem solving, building practical projects and research
 
 ---
